@@ -1,12 +1,12 @@
 {
-    "version": "1.6.8",
+    "version": "1.6.9",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/slingdata-io/sling-cli/releases/download/v1.6.8/sling_windows_amd64.tar.gz",
+            "url": "https://github.com/slingdata-io/sling-cli/releases/download/v1.6.9/sling_windows_amd64.tar.gz",
             "bin": [
                 "sling.exe"
             ],
-            "hash": "dcd75c575601ba977f11a7cdf49a7b84f5058404444c5b164b84cbd7534608c6"
+            "hash": "9f03cb556a8c96d9062330eb442072e3f2f9006270b92a6c7753050af2585eac"
         }
     },
     "homepage": "https://slingdata.io/",
